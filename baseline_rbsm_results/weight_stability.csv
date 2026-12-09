@@ -1,0 +1,101 @@
+target,domain,indicator,mean,std,min,max,count
+target_Compliance,Clinical,Falls,0.10367261521348962,0.019924507267615115,0.07159777563951335,0.12388455502941785,6
+target_Compliance,Clinical,IAD,0.03293907615526336,0.0345541986856161,0.0,0.08299766132363808,6
+target_Compliance,Clinical,Medication Incident,0.010691823521139626,0.020641257878759905,0.0,0.05226553707140604,6
+target_Compliance,Clinical,Pressure Injury,0.32388173761366074,0.06069803001893201,0.22650656163636157,0.38440592690657177,6
+target_Compliance,Clinical,SIRS,0.02004870974557139,0.01898487707038875,0.0,0.05213558923581937,6
+target_Compliance,Clinical,Unplanned Weight Loss - Consecutive,0.0,0.0,0.0,0.0,6
+target_Compliance,Clinical,Unplanned Weight Loss - Significant,0.0035381584303851884,0.00866668278357035,0.0,0.02122895058231113,6
+target_Compliance,Customer,Complaints - Severity 1,0.0,0.0,0.0,0.0,6
+target_Compliance,Customer,Net Promoter Score,0.07805577775177393,0.032668828013339764,0.03008794675383726,0.1269444399476033,6
+target_Compliance,Customer,Quality of Consumer Experience,0.041042190070948364,0.020041307358633322,0.014274323655272534,0.07083204098304915,6
+target_Compliance,Customer,Quality of Life,0.03413075557985012,0.02772695417577632,0.004815754756864627,0.07137003511800859,6
+target_Compliance,Operational,Care Minutes,0.12342514960676963,0.06219469173229887,0.05032441825606831,0.199132591663031,6
+target_Compliance,Operational,Contribution Margin FYTD,0.052610226008667826,0.043274942676174086,0.0,0.1053680962280072,6
+target_Compliance,Operational,Occupancy,0.007046253851676836,0.017259726534728872,0.0,0.04227752311006102,6
+target_Compliance,Operational,RN Minutes,0.10244303367082695,0.05406984341858784,0.014667840658368002,0.16381795694892423,6
+target_Compliance,People,Absenteeism,0.0,0.0,0.0,0.0,6
+target_Compliance,People,Annualised Turnover less than 6 months tenure,0.007338749145634135,0.017976190757089627,0.0,0.04403249487380481,6
+target_Compliance,People,Annualised Turnover overall,0.045941133041361853,0.07334489902156036,0.0,0.16584409327077926,6
+target_Compliance,People,Injury Rate as % Workforce,0.01319461059298041,0.03232006330752378,0.0,0.07916766355788246,6
+target_Compliance,Quality,ACQSC Non compliance,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Clinical,Falls,0.30874445171527537,0.06577805339082846,0.2228703008950991,0.40672263456085866,6
+target_Overall_Rating,Clinical,IAD,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Clinical,Medication Incident,0.005740113904761516,0.01406035013212043,0.0,0.0344406834285691,6
+target_Overall_Rating,Clinical,Pressure Injury,0.34623067809823116,0.05326775585598151,0.2665014442771273,0.43200782809645866,6
+target_Overall_Rating,Clinical,SIRS,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Clinical,Unplanned Weight Loss - Consecutive,0.054185325007871266,0.06380666213765843,0.0,0.15087159914690002,6
+target_Overall_Rating,Clinical,Unplanned Weight Loss - Significant,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Customer,Complaints - Severity 1,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Customer,Net Promoter Score,0.19413728035662817,0.06761841966353688,0.116452556467055,0.2600849197417377,6
+target_Overall_Rating,Customer,Quality of Consumer Experience,0.03841859198533195,0.04284840715716211,0.0,0.09167452256167674,6
+target_Overall_Rating,Customer,Quality of Life,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Operational,Care Minutes,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Operational,Contribution Margin FYTD,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Operational,Occupancy,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,Operational,RN Minutes,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,People,Absenteeism,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,People,Annualised Turnover less than 6 months tenure,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,People,Annualised Turnover overall,0.0,0.0,0.0,0.0,6
+target_Overall_Rating,People,Injury Rate as % Workforce,0.005277774187119132,0.012927853736074139,0.0,0.03166664512271479,6
+target_Overall_Rating,Quality,ACQSC Non compliance,0.047265784744781436,0.05620166169977925,0.0,0.14769808050723546,6
+target_Quality,Clinical,Falls,0.242761808414565,0.03949229412321996,0.19140575894305104,0.294794783757722,6
+target_Quality,Clinical,IAD,0.0050914619641007006,0.008493780085825138,0.0,0.020256638472671173,6
+target_Quality,Clinical,Medication Incident,0.0995731783861859,0.045679296777635936,0.034752669205149155,0.15657870022702056,6
+target_Quality,Clinical,Pressure Injury,0.1517991787528252,0.02346975252099011,0.11434572561742858,0.1775291173363819,6
+target_Quality,Clinical,SIRS,0.12270786734862073,0.012345233648679798,0.1006874489640654,0.13450492314890633,6
+target_Quality,Clinical,Unplanned Weight Loss - Consecutive,0.017828297341378495,0.023785621276628924,0.0,0.05705456205456609,6
+target_Quality,Clinical,Unplanned Weight Loss - Significant,0.018129919284474657,0.03238656015959996,0.0,0.07988601949820383,6
+target_Quality,Customer,Complaints - Severity 1,0.004649712672701701,0.005366678760123996,0.0,0.012352921565824244,6
+target_Quality,Customer,Net Promoter Score,0.005769660332016357,0.008947694160257558,0.0,0.01795643360644574,6
+target_Quality,Customer,Quality of Consumer Experience,0.001236158661888357,0.0021743728841095576,0.0,0.0053367309330574035,6
+target_Quality,Customer,Quality of Life,0.0720883841526898,0.012364556306988461,0.055756867400673565,0.08846009057859439,6
+target_Quality,Operational,Care Minutes,0.0,0.0,0.0,0.0,6
+target_Quality,Operational,Contribution Margin FYTD,0.0013600578627537498,0.003331447784406921,0.0,0.008160347176522498,6
+target_Quality,Operational,Occupancy,0.040631646920752364,0.0165399056447183,0.014327637549991784,0.05413728101554062,6
+target_Quality,Operational,RN Minutes,0.012786675335513432,0.013300122833153799,0.0,0.030911430271666075,6
+target_Quality,People,Absenteeism,0.0,0.0,0.0,0.0,6
+target_Quality,People,Annualised Turnover less than 6 months tenure,0.02169573689966407,0.025961565717773215,0.0,0.0569362576386319,6
+target_Quality,People,Annualised Turnover overall,0.013569576954095055,0.018577706212346435,0.0,0.04170992884173613,6
+target_Quality,People,Injury Rate as % Workforce,0.0661092452695461,0.05263718561000728,0.023074365983224203,0.1683667041885697,6
+target_Quality,Quality,ACQSC Non compliance,0.10221143344622834,0.06354148170531061,0.0,0.15772197955637896,6
+target_Resident_Experience,Clinical,Falls,0.007500858020293366,0.014772503887080993,0.0,0.03692443078915755,6
+target_Resident_Experience,Clinical,IAD,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Clinical,Medication Incident,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Clinical,Pressure Injury,0.09122469836552678,0.08975198816169745,0.0,0.2092068002922169,6
+target_Resident_Experience,Clinical,SIRS,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Clinical,Unplanned Weight Loss - Consecutive,0.014703566630289601,0.03601623564322339,0.0,0.08822139978173761,6
+target_Resident_Experience,Clinical,Unplanned Weight Loss - Significant,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Customer,Complaints - Severity 1,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Customer,Net Promoter Score,0.7054205434543493,0.15319434182873579,0.4792594564301357,0.8828671457545859,6
+target_Resident_Experience,Customer,Quality of Consumer Experience,0.00780077522042101,0.019107918888178445,0.0,0.04680465132252606,6
+target_Resident_Experience,Customer,Quality of Life,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Operational,Care Minutes,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Operational,Contribution Margin FYTD,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Operational,Occupancy,0.004551090244611164,0.01114784887265563,0.0,0.02730654146766698,6
+target_Resident_Experience,Operational,RN Minutes,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,People,Absenteeism,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,People,Annualised Turnover less than 6 months tenure,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,People,Annualised Turnover overall,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,People,Injury Rate as % Workforce,0.0,0.0,0.0,0.0,6
+target_Resident_Experience,Quality,ACQSC Non compliance,0.1687984680645087,0.074618218509481,0.08504119459201627,0.2746093124884899,6
+target_Staffing,Clinical,Falls,0.0,0.0,0.0,0.0,6
+target_Staffing,Clinical,IAD,0.21680355882843705,0.1315688662585178,0.05807710521006108,0.38735915549122474,6
+target_Staffing,Clinical,Medication Incident,0.13297811717701477,0.09201109660751047,0.004680376022440697,0.2632558157496128,6
+target_Staffing,Clinical,Pressure Injury,0.03904610945933897,0.054797490878686836,0.0,0.13736385651435723,6
+target_Staffing,Clinical,SIRS,0.0,0.0,0.0,0.0,6
+target_Staffing,Clinical,Unplanned Weight Loss - Consecutive,0.11373666280893215,0.12574055681661933,0.0,0.25320716237121177,6
+target_Staffing,Clinical,Unplanned Weight Loss - Significant,0.09415398774888284,0.12195427682372129,0.0,0.2725320138393582,6
+target_Staffing,Customer,Complaints - Severity 1,0.0,0.0,0.0,0.0,6
+target_Staffing,Customer,Net Promoter Score,0.13043576805145976,0.06624352351665759,0.0678413942338231,0.2233120913392751,6
+target_Staffing,Customer,Quality of Consumer Experience,0.19795096945204685,0.14021024681366231,0.052845143652600894,0.3560665660758152,6
+target_Staffing,Customer,Quality of Life,0.07150205840994085,0.07971786599201984,0.0,0.169537903073637,6
+target_Staffing,Operational,Care Minutes,0.0,0.0,0.0,0.0,6
+target_Staffing,Operational,Contribution Margin FYTD,0.0,0.0,0.0,0.0,6
+target_Staffing,Operational,Occupancy,0.0,0.0,0.0,0.0,6
+target_Staffing,Operational,RN Minutes,0.0,0.0,0.0,0.0,6
+target_Staffing,People,Absenteeism,0.0,0.0,0.0,0.0,6
+target_Staffing,People,Annualised Turnover less than 6 months tenure,0.0,0.0,0.0,0.0,6
+target_Staffing,People,Annualised Turnover overall,0.0,0.0,0.0,0.0,6
+target_Staffing,People,Injury Rate as % Workforce,0.0,0.0,0.0,0.0,6
+target_Staffing,Quality,ACQSC Non compliance,0.0033927680639468127,0.00831055057228006,0.0,0.020356608383680877,6
