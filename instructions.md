@@ -137,7 +137,7 @@ Four experimental configurations are available.
 | C1 | 0–25% | Unrestricted |
 | C2 | 0–100% | 10–40% |
 | C3 | 0–25% | 10–40% |
-
+| C4 | 0-30% | Unrestricted |
 All configurations enforce non-negativity and sum-to-one.
 
 Start with C0 to verify that the model works before introducing additional constraints.
